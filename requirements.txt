@@ -1,0 +1,13 @@
+﻿# Hermes 金融智能体 - Python 依赖包
+
+# HTTP 请求库
+requests>=2.31.0
+
+# 时间处理
+python-dateutil>=2.8.2
+
+# JSON schema 验证（可选）
+jsonschema>=4.19.0
+
+# 日志美化（可选）
+colorama>=0.4.6
